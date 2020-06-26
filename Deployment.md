@@ -9,4 +9,4 @@ In `heroku-branch` branch
 6. Run `heroku run flask db upgrade` to upgrade your heroku app database.
 
 Congratulations, now the app should be successfully deployed to Heroku
-> **Note**: `heroku-branch` is a clone of the master branch but the `build` directory in frontend is not ignored by git, the `requirements.txt` file is copied to the project root directory and Heroku `Procfile` has been created in the project root directory
+> **_Note_**: `heroku-branch` is a clone of the master branch but the `build` directory in frontend is not ignored by git, the `requirements.txt` file is copied to the project root directory and Heroku `Procfile` has been created in the project root directory
