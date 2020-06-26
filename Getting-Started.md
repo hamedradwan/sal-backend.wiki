@@ -1,4 +1,3 @@
-# Getting Started
 This Project requires [Python](https://www.python.org/) 3.6+, [Node](https://nodejs.org/) 12+ and [PostgreSQL](https://www.postgresql.org/) 11+
 
 ## Local Development
