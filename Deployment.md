@@ -1,12 +1,18 @@
-Deployment Instructions to [Heroku](https://www.heroku.com/) cloud platform via GIT
+## Heroku Deployment
+Deploying the app to [Heroku](https://www.heroku.com/) cloud platform via GIT:
 
-In `heroku-branch` branch
-1. Create new heroku app
-2. Add the heroku app git remote to the project
-3. Add [Heroku PostgreSQL](https://elements.heroku.com/addons/heroku-postgresql) to your Heroku app
-4. Set `CLIENT_ID` and `CLIENT_SECRET` heroku environment variables to your auth0 management API credentials. And set `FLASK_APP` to `backend.app`
-5. Push the `heroku-branch` to heroku master branch via `git push heroku heroku-branch:master`
-6. Run `heroku run flask db upgrade` to upgrade your heroku app database.
+1. Create new heroku app.
+2. Add the heroku app git remote to the project.
+3. Add [Heroku PostgreSQL](https://elements.heroku.com/addons/heroku-postgresql) to your Heroku app.
+4. Set all environment variables founded in `.env.example` in Heroku [Config Vars](https://devcenter.heroku.com/articles/config-vars) (except for DATABASE_URL as this is set manually by Heroku PostgreSQL).
+5. Push the master branch to heroku master branch via the following command:
+   ```
+   git push heroku master
+   ```
+6. Run the following commands to upgrade and seed your app database:
+   ```
+   heroku run flask db upgrade
+   heroku run flask db_seed
+   ```
 
-Congratulations, now the app should be successfully deployed to Heroku
-> **_Note_**: `heroku-branch` is a clone of the master branch but the `build` directory in frontend is not ignored by git, the `requirements.txt` file is copied to the project root directory and Heroku `Procfile` has been created in the project root directory
+Congratulations, now the app should be successfully deployed to Heroku.
