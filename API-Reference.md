@@ -2,7 +2,7 @@ Sal API is organized around [REST](http://en.wikipedia.org/wiki/Representational
 
 **Base URL**
 ```
-https://api.sal22.tech/api
+http://api.sal22.tech/api
 ```
 
 ## Authentication
