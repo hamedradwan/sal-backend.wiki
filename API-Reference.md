@@ -17,4 +17,4 @@ Example for this would be when attempting to delete a question which is not your
 
 ## Endpoints
 
-Head over <a href="https://documenter.getpostman.com/view/11350135/Tzm8Euxs" target="_blank">Here</a> for Postman API documentation.
+Head over [Here](https://documenter.getpostman.com/view/11350135/Tzm8Euxs) for Postman API documentation.
