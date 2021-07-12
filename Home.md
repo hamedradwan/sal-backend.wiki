@@ -1,1 +1,1 @@
-Welcome to the sal wiki!
+Welcome to the Sal backend wiki!
