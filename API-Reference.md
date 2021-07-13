@@ -2,7 +2,7 @@ Sal API is organized around [REST](http://en.wikipedia.org/wiki/Representational
 
 **Base URL**
 ```
-http://api.sal22.tech/api
+https://sal-backend.herokuapp.com/api
 ```
 
 ## Authentication
