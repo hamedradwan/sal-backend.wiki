@@ -18,7 +18,7 @@ This Project requires [Python](https://www.python.org/) 3.7+ and [PostgreSQL](ht
    ```
 2. Install python requirements by running the command below:
    ```
-   pip3 install requirements.txt
+   pip3 install -r requirements.txt
    ```
 3. Copy `.env.example` file to the root directory as `.env` and then update DATABASE_URL within it to be a valid [SQLAlchemy](https://www.sqlalchemy.org/) database URI
    > **Note:** mailing will not work unless you provide the application with a valid MAIL_USERNAME & MAIL_PASSWORD, you can update them to use your personal email and password but make sure to also update [flask-mail](https://pythonhosted.org/Flask-Mail/) related config in `config.py` to use your mail provider server & port
